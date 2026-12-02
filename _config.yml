@@ -1,13 +1,19 @@
 # Site
-repository: sproogen/resume-theme
+repository: dassharma/dassharma.github.io
 favicon: images/favicon.ico
+# User site: no project subpath. Set explicitly so link previews stay on
+# https://dassharma.github.io even when the GitHub metadata plugin runs.
+url: https://dassharma.github.io
+baseurl: ""
+lang: en
+description: "Tamit Kumar Das Sharma, Engagement Manager at Deloitte (Walldorf, remote). Greenfield SAP S/4HANA, clean core, and BTP. Formerly SAP Technical Architect at EXA AG and a developer at SAP Labs Bengaluru."
 
 # Content configuration version
 version: 2
 
 # Personal info
 name: Tamit Kumar Das Sharma
-title: SAP Evangelist & Architect | Engagement Manager | Blogger
+title: "SAP Evangelist & Architect | Engagement Manager @ Deloitte | S/4HANA Greenfield & Clean Core | BTP · RAP · AI in ABAP | Agile Software Engineering Coach | Ex-SAP Labs"
 email: tamitdassharma@icloud.com
 #website: www.github.com/sproogen/resume-theme
 
@@ -25,18 +31,20 @@ github_username:  dassharma
 instagram_username: inomadicsoul
 # xing_username: jekyll
 # pinterest_username: jekyll
-youtube_username: inomadicsoul
+# The theme builds https://www.youtube.com/<username>, which 404s for this handle.
+# The channel is https://www.youtube.com/@inomadicsoul, set under additional_links.
+# youtube_username: inomadicsoul
 # googleplus_username: +jekyll
 # orcid_username: 0000-0000-0000-0000
 
-# Additional icon links
-#additional_links:
-#- title: itsgoingto.be
-#  icon: fas fa-globe
-#  url: https://www.itsgoingto.be
-# - title: another link
-#   icon: font awesome brand icon name (eg. fab fa-twitter) (https://fontawesome.com/icons?d=gallery&m=free)
-#   url: Link url (eg. https://google.com)
+# Additional icon links. YouTube is here so the href can include the @ handle.
+additional_links:
+  - title: YouTube
+    icon: fab fa-youtube
+    url: https://www.youtube.com/@inomadicsoul
+  - title: SAP Community
+    icon: fas fa-blog
+    url: https://community.sap.com/t5/user/viewprofilepage/user-id/153763
 
 # Google Analytics and Tag Manager
 # Using more than one of these may cause issues with reporting
@@ -47,10 +55,22 @@ youtube_username: inomadicsoul
 # About Section
 about_title: About Me
 about_profile_image: images/IMG_8459.jpeg
+about_profile_image_alt: "Portrait of Tamit Kumar Das Sharma"
 about_content: | # this will include new lines to allow paragraphs
-  Hi, my name’s Tamit and I’m a SAP Evangelist & Solution Architect (Product Owner) with 11+ years in ABAP Cloud & S/4HANA. I specialize in clean-core extensibility, RAP/Fiori development, enterprise integration, and analytics that deliver 60-85% process optimizations. I’ve led teams at EXA AG, SAP Labs, and Capgemini.
+  Hi, my name’s Tamit and I’m an Engagement Manager at Deloitte in Walldorf, working remotely since April 2026. I focus on greenfield SAP S/4HANA, clean core, and SAP BTP.
+
+  Experience, newest to oldest:
+
+  - **Deloitte** — Engagement Manager (April 2026–present), Walldorf, remote
+  - **EXA AG** — SAP Technical Architect (2022–2026)
+  - **SAP Labs Bengaluru** — Developer (May 2017–March 2022)
+  - **Capgemini** — Senior Software Engineer (December 2014–April 2017)
+
+  With 11+ years in ABAP Cloud and S/4HANA, I specialize in clean-core extensibility, RAP/Fiori development, enterprise integration, and analytics that deliver 60-85% process optimizations.
 
   I am most skilled in: <mark>RAP/ABAP Cloud</mark> and <mark>Clean-Core S/4HANA</mark>
+
+  [Connect with me on LinkedIn](https://www.linkedin.com/in/tamitdassharma/)
 
 content:
 #- title: Projects # Title for the section
@@ -133,22 +153,21 @@ content:
           I thrived in WBUT’s competitive environment, leading group projects and hackathons that honed my ability to deliver complex solutions under tight deadlines – skills I’ve scaled to enterprise S/4HANA implementations at EXA AG and SAP Labs.
 
   - title: SAP Blogs Authored
-    link: blogs.sap.com
     layout: text
     content: |
-      I’m an SAP consultant passionate about simplifying technology and sharing what I learn along the way. Here you’ll find my blogs originally written for the SAP Community—covering real project experiences, practical insights, and ideas that inspire better solutions within the SAP ecosystem. 
-      - Unlock S/4HANA Cloud Secrets: Hybrid Events+APIs Strategy for Seamless BTP Data Flows
-      - Unleashing ABAP Potential: An introduction to Extension Libraries (XCO) 
-      - Platform agnostic ABAP Add-On Development and use of standard objects in Cloud Development
-      - Custom SLA milestones
-      - Way to achieve clean design in ABAP Classes !!
-      - Signatures ~ Default it in SAP Service Cloud
-      - Handling of Multiple – Channel E-mail addresses in the TO or CC field
-      - SLA milestone calculation affected due to new holiday introduced
-      - Create custom code list restriction
-    link: https://community.sap.com/t5/crm-and-cx-blog-posts-by-sap/create-custom-code-list-restriction/ba-p/13388223    
-    link: | 
-        https://community.sap.com/t5/crm-and-cx-blog-posts-by-sap/create-custom-code-list-restriction/ba-p/13388223
+      I’m an SAP consultant passionate about simplifying technology and sharing what I learn along the way. Here you’ll find my blogs originally written for the SAP Community—covering real project experiences, practical insights, and ideas that inspire better solutions within the SAP ecosystem.
+
+      [SAP Community profile](https://community.sap.com/t5/user/viewprofilepage/user-id/153763)
+
+      - [Unlock S/4HANA Cloud Secrets: Hybrid Events+APIs Strategy for Seamless BTP Data Flows](https://community.sap.com/t5/technology-blog-posts-by-members/unlock-s-4hana-cloud-secrets-hybrid-events-apis-strategy-for-seamless-btp/ba-p/14326758)
+      - [Unleashing ABAP Potential: An introduction to Extension Libraries (XCO)](https://community.sap.com/t5/technology-blog-posts-by-sap/unleashing-abap-potential-an-introduction-to-extension-libraries-xco/ba-p/13949814)
+      - [Platform agnostic ABAP Add-On Development and use of standard objects in Cloud Development](https://community.sap.com/t5/technology-blog-posts-by-members/platform-agnostic-abap-add-on-development-and-use-of-standard-objects-in/ba-p/13637199)
+      - [Custom SLA milestones](https://community.sap.com/t5/crm-and-cx-blog-posts-by-sap/custom-sla-milestones/ba-p/13430875)
+      - [Way to achieve clean design in ABAP Classes !!](https://community.sap.com/t5/enterprise-resource-planning-blog-posts-by-sap/way-to-achieve-clean-design-in-abap-classes/ba-p/13446249)
+      - [Signatures ~ Default it in SAP Service Cloud](https://community.sap.com/t5/crm-and-cx-blog-posts-by-sap/signatures-default-it-in-sap-service-cloud/ba-p/13398364)
+      - [Handling of Multiple – Channel E-mail addresses in the TO or CC field](https://community.sap.com/t5/crm-and-cx-blog-posts-by-sap/handling-of-multiple-channel-e-mail-addresses-in-the-to-or-cc-field/ba-p/13399296)
+      - [SLA milestone calculation affected due to new holiday introduced](https://community.sap.com/t5/crm-and-cx-blog-posts-by-sap/sla-milestone-calculation-affected-due-to-new-holiday-introduced/ba-p/13405002)
+      - [Create custom code list restriction](https://community.sap.com/t5/crm-and-cx-blog-posts-by-sap/create-custom-code-list-restriction/ba-p/13388223)
       
   - title: A Little More About Me
     layout: text
@@ -168,6 +187,19 @@ content:
 footer_show_references: true
 # references_title: References on request (Override references text)
 
+# SameAs targets for the Person JSON-LD in _includes/head.html.
+# jekyll-seo-tag also reads these for its own WebSite JSON-LD.
+author:
+  name: Tamit Kumar Das Sharma
+
+social:
+  name: Tamit Kumar Das Sharma
+  links:
+    - https://www.linkedin.com/in/tamitdassharma/
+    - https://github.com/dassharma
+    - https://community.sap.com/t5/user/viewprofilepage/user-id/153763
+    - https://www.youtube.com/@inomadicsoul
+
 # Build settings
 remote_theme: sproogen/resume-theme
 
@@ -176,4 +208,5 @@ sass:
   style: compressed
 
 plugins:
- - jekyll-seo-tag
+  - jekyll-seo-tag
+  - jekyll-sitemap

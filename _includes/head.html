@@ -1,0 +1,47 @@
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>{{ site.name }} | {{ site.title }}</title>
+  {%- seo title=false -%}
+  {%- if site.description -%}
+  <meta name="twitter:description" content="{{ site.description | strip_newlines | strip | escape }}">
+  {%- endif -%}
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": {{ site.name | jsonify }},
+    "jobTitle": "Engagement Manager",
+    "url": {{ '/' | absolute_url | jsonify }},
+    "image": {{ site.about_profile_image | absolute_url | jsonify }},
+    "email": {{ site.email | jsonify }},
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Deloitte",
+      "url": "https://www.deloitte.com/de"
+    },
+    "sameAs": [
+      "https://www.linkedin.com/in/tamitdassharma/",
+      "https://github.com/dassharma",
+      "https://community.sap.com/t5/user/viewprofilepage/user-id/153763",
+      "https://www.youtube.com/@inomadicsoul"
+    ]
+  }
+  </script>
+
+  <link rel="stylesheet" href="{{ '/assets/main.css' | relative_url }}">
+  <link rel="shortcut icon" type="image/x-icon" href="{{ site.favicon | default: '/assets/favicon.ico' | relative_url }}">
+
+  {%- if jekyll.environment == 'production' and site.google_analytics -%}
+    {%- include google-analytics.html -%}
+  {%- endif -%}
+  {%- if jekyll.environment == 'production' and site.gtm -%}
+    {%- include gtm_head.html -%}
+  {%- endif -%}
+  {%- if jekyll.environment == 'production' and site.gtag -%}
+    {%- include gtag.html -%}
+  {%- endif -%}
+</head>

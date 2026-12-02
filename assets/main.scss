@@ -3,3 +3,31 @@
 ---
 
 @import 'modern-resume-theme';
+
+// The theme paints the portrait as a CSS background, which cannot carry alt text.
+// An <img> fills the same circle and keeps the inset shadow.
+.profile-img {
+  overflow: hidden;
+  position: relative;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    border-radius: inherit;
+  }
+
+  &::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    border-radius: inherit;
+    box-shadow: inset 0 0 20px #636161;
+    pointer-events: none;
+  }
+}
