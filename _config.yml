@@ -6,14 +6,14 @@ favicon: images/favicon.ico
 url: https://dassharma.github.io
 baseurl: ""
 lang: en
-description: "Tamit Kumar Das Sharma, Engagement Manager at Deloitte (Walldorf, remote). Greenfield SAP S/4HANA, clean core, and BTP. Formerly SAP Technical Architect at EXA AG and a developer at SAP Labs Bengaluru."
+description: "Tamit Kumar Das Sharma, Engagement Manager at Deloitte (Walldorf, remote). SAP S/4HANA Transformation, clean core, and BTP. Formerly SAP Solution Architect at EXA AG and a developer at SAP Labs Bengaluru."
 
 # Content configuration version
 version: 2
 
 # Personal info
 name: Tamit Kumar Das Sharma
-title: "SAP Evangelist & Architect | Engagement Manager @ Deloitte | S/4HANA Greenfield & Clean Core | BTP · RAP · AI in ABAP | Agile Software Engineering Coach | Ex-SAP Labs"
+title: "SAP Evangelist & Architect | Engagement Manager @ Deloitte | S/4HANA Transformation & Clean Core | BTP · RAP · AI in ABAP | Agile Software Engineering Coach | Ex-SAP Labs"
 email: tamitdassharma@icloud.com
 #website: www.github.com/sproogen/resume-theme
 
@@ -57,7 +57,7 @@ about_title: About Me
 about_profile_image: images/IMG_8459.jpeg
 about_profile_image_alt: "Portrait of Tamit Kumar Das Sharma"
 about_content: | # this will include new lines to allow paragraphs
-  Hi, my name’s Tamit and I’m an Engagement Manager at Deloitte in Walldorf, working remotely since April 2026. I focus on greenfield SAP S/4HANA, clean core, and SAP BTP.
+  Hi, my name’s Tamit and I’m an Engagement Manager at Deloitte in Walldorf, working remotely since April 2026. I focus on SAP S/4HANA Transformation, clean core, and SAP BTP.
 
   Experience, newest to oldest:
 
@@ -103,7 +103,7 @@ content:
         quote: >
           Driving clean‑core SAP transformations from strategy to value realization.
         description: | # this will include new lines to allow paragraphs
-            I drive enterprise‑scale SAP transformations from strategy through execution, specializing in greenfield SAP S/4HANA programs. My focus lies on Clean Core architectures, cloud readiness, and sustainable operating models. I work closely with senior stakeholders to translate business priorities into scalable SAP landscapes, delivering measurable value through disciplined governance, global delivery collaboration, and a strong emphasis on long‑term operability.
+            I drive enterprise‑scale SAP transformations from strategy through execution, specializing in SAP S/4HANA Transformation programs with AI. My focus lies on Clean Core architectures, cloud readiness, and sustainable operating models. I work closely with senior stakeholders to translate business priorities into scalable SAP landscapes, delivering measurable value through disciplined governance, global delivery collaboration, and a strong emphasis on long‑term operability.
             
       - layout: left
         title: EXA AG
