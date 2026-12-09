@@ -31,3 +31,261 @@
     pointer-events: none;
   }
 }
+
+// Blog pages. The resume header, about section, and content blocks are untouched.
+.header-right .blog-nav-link {
+  margin-top: 0;
+  margin-bottom: 0.4rem;
+
+  a {
+    color: #477dca;
+    font-size: 1.6rem;
+    font-weight: 500;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+}
+
+.blog-shell {
+  max-width: 860px;
+  margin: 0 auto 4rem;
+  padding: 0 0.5rem;
+}
+
+.blog-back {
+  margin: 0.5rem 0 1.2rem;
+  text-align: left;
+  font-size: 1.5rem;
+
+  a {
+    font-weight: 500;
+  }
+}
+
+.blog-title {
+  font-size: 3rem;
+  font-weight: 300;
+  text-align: center;
+  border-bottom: dashed 2px #cccccc;
+  padding-bottom: 10px;
+  margin-bottom: 1.2rem;
+}
+
+.blog-intro {
+  text-align: center;
+  font-size: 1.6rem;
+  margin-bottom: 2.4rem;
+}
+
+.blog-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.6rem;
+}
+
+.blog-card {
+  display: flex;
+  gap: 1.2rem;
+  align-items: flex-start;
+  padding-bottom: 1.4rem;
+  border-bottom: dashed 1px #cccccc;
+}
+
+.blog-card-thumb {
+  flex: 0 0 180px;
+  display: block;
+
+  img {
+    width: 180px;
+    height: 112px;
+    object-fit: contain;
+    border-radius: 12px;
+    background: #f6f0e4;
+    display: block;
+  }
+}
+
+.blog-card-body {
+  min-width: 0;
+
+  h2 {
+    font-size: 1.9rem;
+    font-weight: 500;
+    text-align: left;
+    margin: 0 0 0.3rem;
+
+    a {
+      color: inherit;
+      font-weight: 500;
+    }
+  }
+}
+
+.blog-card-date {
+  display: block;
+  font-size: 1.3rem;
+  opacity: 0.75;
+  margin-bottom: 0.4rem;
+}
+
+.blog-card-excerpt {
+  font-size: 1.5rem;
+  text-align: left;
+  margin: 0;
+}
+
+.blog-article {
+  h1 {
+    font-size: 2.5rem;
+    font-weight: 500;
+    text-align: left;
+    line-height: 1.25;
+    margin: 0 0 0.6rem;
+  }
+
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    text-align: left;
+    border-bottom: 0;
+    padding-bottom: 0;
+    margin: 1.8rem 0 0.7rem;
+    font-weight: 500;
+  }
+
+  h2 { font-size: 2rem; }
+  h3 { font-size: 1.7rem; }
+  h4, h5, h6 { font-size: 1.5rem; }
+
+  p,
+  ul,
+  ol {
+    font-size: 1.65rem;
+    text-align: left;
+  }
+
+  li { margin-bottom: 0.35rem; }
+
+  blockquote {
+    margin: 1rem 0;
+    padding: 0.2rem 0 0.2rem 1rem;
+    border-left: 3px solid #477dca;
+    font-size: 1.55rem;
+  }
+
+  img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 1.2rem auto;
+    background: #fff;
+    border-radius: 8px;
+  }
+
+  pre {
+    overflow-x: auto;
+    padding: 1rem 1.1rem;
+    border-radius: 8px;
+    background: #f4f1ea;
+    font-size: 1.35rem;
+    line-height: 1.45;
+    text-align: left;
+  }
+
+  code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 0.92em;
+  }
+
+  table {
+    display: block;
+    overflow-x: auto;
+    table-layout: auto;
+    font-size: 1.4rem;
+  }
+
+  th,
+  td {
+    padding: 0.6rem 0.8rem;
+    text-align: left;
+  }
+}
+
+.blog-article img.blog-cover {
+  width: 100%;
+  height: auto;
+  max-height: none;
+  object-fit: contain;
+  border-radius: 16px;
+  background: #f6f0e4;
+  margin: 0 0 1.4rem;
+}
+
+.blog-meta {
+  font-size: 1.4rem;
+  margin-bottom: 1rem;
+  text-align: left;
+}
+
+.blog-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: 0.6rem;
+}
+
+.blog-tag {
+  display: inline-block;
+  border: 1px solid #c8c8c8;
+  border-radius: 999px;
+  padding: 0.1rem 0.7rem;
+  font-size: 1.25rem;
+}
+
+.dark {
+  .blog-title,
+  .blog-card {
+    border-color: #555;
+  }
+
+  .blog-article pre {
+    background: #1a1a1a;
+    color: #e6e6e6;
+  }
+
+  .blog-article th,
+  .blog-article td {
+    border-color: #444;
+  }
+
+  .blog-tag {
+    border-color: #666;
+  }
+
+  .header-right .blog-nav-link a {
+    color: #9ec1ff;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .blog-card {
+    flex-direction: column;
+  }
+
+  .blog-card-thumb,
+  .blog-card-thumb img {
+    width: 100%;
+    height: auto;
+    max-height: 220px;
+  }
+
+  .blog-title {
+    font-size: 2.4rem;
+  }
+
+  .blog-article h1 {
+    font-size: 2.1rem;
+  }
+}

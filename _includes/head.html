@@ -3,8 +3,9 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <title>{{ site.name }} | {{ site.title }}</title>
+  <title>{%- if page.url == "/" -%}{{ site.name }} | {{ site.title }}{%- else -%}{{ page.title | default: site.name | escape }} | {{ site.name | escape }}{%- endif -%}</title>
   {%- seo title=false -%}
+  {%- feed_meta -%}
   {%- if site.description -%}
   <meta name="twitter:description" content="{{ site.description | strip_newlines | strip | escape }}">
   {%- endif -%}

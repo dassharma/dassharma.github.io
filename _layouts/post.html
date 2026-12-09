@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="{{ page.lang | default: site.lang | default: 'en' }}">
+
+{%- include head.html -%}
+
+<body class="{% if site.darkmode == true and site.darkmode != 'never' %}dark{% endif %}">
+
+  {%- include header.html -%}
+
+  <main class="page-content" aria-label="Blog post">
+    <div class="wrapper">
+      <div class="container blog-shell">
+        <p class="blog-back no-print">
+          <a href="{{ '/' | relative_url }}">← Resume</a>
+          ·
+          <a href="{{ '/blog/' | relative_url }}">Blog</a>
+        </p>
+        <article class="blog-article">
+          {%- if page.image -%}
+            <img class="blog-cover" src="{{ page.image | relative_url }}" alt="{{ page.image_alt | default: page.title | escape }}">
+          {%- endif -%}
+          <h1>{{ page.title | escape }}</h1>
+          <div class="blog-meta">
+            <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>
+            {%- if page.categories -%}
+              <span> · {{ page.categories | join: ", " | escape }}</span>
+            {%- endif -%}
+            {%- if page.tags -%}
+              <div class="blog-tags">
+                {%- for tag in page.tags -%}
+                  <span class="blog-tag">{{ tag | escape }}</span>
+                {%- endfor -%}
+              </div>
+            {%- endif -%}
+          </div>
+          {{ content }}
+        </article>
+      </div>
+    </div>
+  </main>
+
+  {%- include footer.html -%}
+</body>
+
+</html>
