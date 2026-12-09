@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-labelledby="t d">
+  <title id="t">Custom code list restriction</title>
+  <desc id="d">An administrator crossing a couple of party roles off a hand-drawn dropdown list.</desc>
+  <rect width="800" height="450" rx="18" fill="#f7f1e4"/>
+  <g fill="none" stroke="#2c2926" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M46 38c40 8 70-6 110 2M48 60c30 6 48-4 78 3" stroke="#d8c7a4" stroke-width="3"/>
+    <path d="M640 390c50 10 90-8 130 4" stroke="#d8c7a4" stroke-width="3"/>
+    
+    <rect x="230" y="80" width="340" height="64" rx="10" stroke="#3d6fbe" stroke-width="3" fill="#fff"/>
+    <path d="M520 96l22 16 22-16" stroke="#3d6fbe" stroke-width="3"/>
+    <rect x="230" y="156" width="340" height="210" rx="10" stroke-width="3" fill="#fffdf8"/>
+    <path d="M260 196h180M260 236h160M260 276h170M260 316h150" stroke-width="2.5"/>
+    <path d="M250 228c40 6 150-8 190 6" stroke="#c46a4a" stroke-width="3"/>
+    <path d="M250 308c50 8 140-10 200 4" stroke="#c46a4a" stroke-width="3"/>
+    <circle cx="140" cy="200" r="28" stroke-width="3" fill="#ffe8c7"/>
+    <path d="M124 192h6M152 192h6M130 214c8 8 16 6 22-2" stroke-width="2.5"/>
+    <path d="M140 228v36M140 248h36M176 240l30-20" stroke-width="3"/>
+    <path d="M200 214c16-6 22 2 28 8" stroke="#e07a3d" stroke-width="3"/>
+    <text x="260" y="120" fill="#2c2926" stroke="none" font-family="Comic Sans MS, Comic Sans, cursive" font-size="22">role code</text>
+    
+  </g>
+</svg>

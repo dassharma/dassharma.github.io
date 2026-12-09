@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-labelledby="t d">
+  <title id="t">Default email signatures</title>
+  <desc id="d">An agent choosing a big handwritten signature to drop onto an outgoing letter.</desc>
+  <rect width="800" height="450" rx="18" fill="#f7f1e4"/>
+  <g fill="none" stroke="#2c2926" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M46 38c40 8 70-6 110 2M48 60c30 6 48-4 78 3" stroke="#d8c7a4" stroke-width="3"/>
+    <path d="M640 390c50 10 90-8 130 4" stroke="#d8c7a4" stroke-width="3"/>
+    
+    <rect x="300" y="90" width="280" height="200" rx="8" stroke-width="3" fill="#fff"/>
+    <path d="M330 140h180M330 170h140" stroke-width="2.5"/>
+    <path d="M340 230c30-20 40 16 70-4 24-16 40 18 70 0 16-10 28 8 40-2" stroke="#3d6fbe" stroke-width="3"/>
+    <circle cx="170" cy="170" r="28" stroke-width="3" fill="#ffe8c7"/>
+    <path d="M154 162h6M182 162h6M160 184c8 8 18 7 24-1" stroke-width="2.5"/>
+    <path d="M170 198v40M170 214c-30 4-40 24-36 40M200 210l40-30 16 10" stroke-width="3"/>
+    <path d="M250 176c20-8 30-4 40 6" stroke="#e07a3d" stroke-width="3"/>
+    <text x="330" y="320" fill="#2c2926" stroke="none" font-family="Comic Sans MS, Comic Sans, cursive" font-size="22">default signature</text>
+    
+  </g>
+</svg>

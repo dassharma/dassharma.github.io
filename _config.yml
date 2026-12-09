@@ -210,3 +210,31 @@ sass:
 plugins:
   - jekyll-seo-tag
   - jekyll-sitemap
+  - jekyll-feed
+
+# Blog posts keep the resume home page untouched. Permalinks apply only to posts.
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      author: Tamit Kumar Das Sharma
+      permalink: /blog/:year/:month/:day/:title/
+
+feed:
+  path: feed.xml
+
+# Keep the image brief in the repo without publishing it as a page.
+# This list replaces Jekyll's defaults, so the usual build clutter stays excluded.
+exclude:
+  - .sass-cache/
+  - .jekyll-cache/
+  - .jekyll-metadata
+  - gemfiles/
+  - Gemfile
+  - Gemfile.lock
+  - node_modules/
+  - vendor/
+  - .bundle/
+  - images/blog/IMAGE_BRIEFS.md

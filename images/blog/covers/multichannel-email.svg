@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-labelledby="t d">
+  <title id="t">Multiple email channels</title>
+  <desc id="d">One customer letter splitting toward two different service mailboxes.</desc>
+  <rect width="800" height="450" rx="18" fill="#f7f1e4"/>
+  <g fill="none" stroke="#2c2926" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M46 38c40 8 70-6 110 2M48 60c30 6 48-4 78 3" stroke="#d8c7a4" stroke-width="3"/>
+    <path d="M640 390c50 10 90-8 130 4" stroke="#d8c7a4" stroke-width="3"/>
+    
+    <rect x="80" y="140" width="160" height="110" rx="8" stroke-width="3" fill="#fff"/>
+    <path d="M80 150l80 50 80-50" stroke="#3d6fbe" stroke-width="3"/>
+    <path d="M240 190c60-40 80-20 140-10" stroke="#e07a3d" stroke-width="3"/>
+    <path d="M240 210c70 30 90 50 150 30" stroke="#3d8c6e" stroke-width="3"/>
+    <rect x="500" y="110" width="130" height="80" rx="8" stroke="#e07a3d" stroke-width="3" fill="#fff6ea"/>
+    <path d="M500 120l65 36 65-36" stroke="#e07a3d" stroke-width="3"/>
+    <rect x="520" y="250" width="130" height="80" rx="8" stroke="#3d8c6e" stroke-width="3" fill="#e7f6ee"/>
+    <path d="M520 260l65 36 65-36" stroke="#3d8c6e" stroke-width="3"/>
+    <text x="530" y="168" fill="#2c2926" stroke="none" font-family="Comic Sans MS, Comic Sans, cursive" font-size="18">help@</text>
+    <text x="548" y="308" fill="#2c2926" stroke="none" font-family="Comic Sans MS, Comic Sans, cursive" font-size="18">support@</text>
+    <circle cx="150" cy="300" r="16" stroke-width="2.5" fill="#ffe8c7"/>
+    <path d="M142 296h4M156 296h4M146 306c4 3 8 3 12 0" stroke-width="2"/>
+    
+  </g>
+</svg>
