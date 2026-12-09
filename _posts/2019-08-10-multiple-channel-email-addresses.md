@@ -13,8 +13,8 @@ tags:
   - "Product Information"
 excerpt: "How SAP Service Cloud can open a separate ticket per email channel when a message lists more than one channel in TO or CC."
 description: "How SAP Service Cloud can open a separate ticket per email channel when a message lists more than one channel in TO or CC."
-image: /images/blog/covers/multichannel-email.svg
-image_alt: "Hand-drawn cover of one customer letter splitting toward two different service mailboxes"
+image: /images/blog/covers/multichannel-email.jpg
+image_alt: "Caricature of Tamit sorting letters between help@ and support@ mailboxes"
 original_url: https://community.sap.com/t5/crm-and-cx-blog-posts-by-sap/handling-of-multiple-channel-e-mail-addresses-in-the-to-or-cc-field/ba-p/13399296
 ---
 

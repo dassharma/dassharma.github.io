@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 430" role="img" aria-labelledby="t d">
+  <title id="t">Query service</title>
+  <desc id="d">A BTP service queries S/4HANA nightly for new or changed financial postings.</desc>
+  <rect width="960" height="430" rx="18" fill="#f6f1e6"/>
+  <g fill="none" stroke="#2a2724" stroke-linecap="round" stroke-linejoin="round">
+    <text x="300" y="52" fill="#2a2724" stroke="none" font-family="Lato, Liberation Sans, sans-serif" font-size="22" font-weight="600" text-anchor="middle">S/4HANA Cloud services</text>
+    <path d="M54 78 h390 q16 2 16 16 v46 q-1 16 -16 16 h-390 q-16 -2 -14 -16 v-46 q2 -16 14 -16z" fill="#d7e7fb" stroke="#3d6fbe" stroke-width="2.4"/>
+    <text x="250" y="112" fill="#2a2724" stroke="none" font-family="Lato, Liberation Sans, sans-serif" font-size="20" font-weight="600" text-anchor="middle">Financial line items</text>
+    <text x="250" y="136" fill="#2a2724" stroke="none" font-family="Lato, Liberation Sans, sans-serif" font-size="15" font-weight="500" text-anchor="middle">GL  ·  CO  ·  ML  ·  AA</text>
+    <path d="M54 168 h390 q16 2 16 16 v46 q-1 16 -16 16 h-390 q-16 -2 -14 -16 v-46 q2 -16 14 -16z" fill="#d7e7fb" stroke="#3d6fbe" stroke-width="2.4"/>
+    <text x="250" y="202" fill="#2a2724" stroke="none" font-family="Lato, Liberation Sans, sans-serif" font-size="20" font-weight="600" text-anchor="middle">Profitability</text>
+    <text x="250" y="226" fill="#2a2724" stroke="none" font-family="Lato, Liberation Sans, sans-serif" font-size="15" font-weight="500" text-anchor="middle">Margin analysis</text>
+    <path d="M54 258 h390 q16 2 16 16 v46 q-1 16 -16 16 h-390 q-16 -2 -14 -16 v-46 q2 -16 14 -16z" fill="#d7e7fb" stroke="#3d6fbe" stroke-width="2.4"/>
+    <text x="250" y="292" fill="#2a2724" stroke="none" font-family="Lato, Liberation Sans, sans-serif" font-size="20" font-weight="600" text-anchor="middle">Material valuation</text>
+    <text x="250" y="316" fill="#2a2724" stroke="none" font-family="Lato, Liberation Sans, sans-serif" font-size="15" font-weight="500" text-anchor="middle">Cost components</text>
+    <path d="M470 210 C515.0 202, 515.0 216, 548 210" stroke="#d07a3a" stroke-width="2.6"/><path d="M544 203 L560 210 L544 217" stroke="#d07a3a" stroke-width="2.6"/>
+    <text x="515" y="190" fill="#2a2724" stroke="none" font-family="Lato, Liberation Sans, sans-serif" font-size="14" font-weight="600" text-anchor="middle">nightly</text>
+    <path d="M584 110 h320 q16 2 16 16 v168 q-1 16 -16 16 h-320 q-16 -2 -14 -16 v-168 q2 -16 14 -16z" fill="#ffe7b0" stroke="#c4922a" stroke-width="2.4"/>
+    <text x="745" y="180" fill="#2a2724" stroke="none" font-family="Lato, Liberation Sans, sans-serif" font-size="24" font-weight="600" text-anchor="middle">BTP service</text>
+    <text x="745" y="216" fill="#2a2724" stroke="none" font-family="Lato, Liberation Sans, sans-serif" font-size="18" font-weight="500" text-anchor="middle">pulls new and</text>
+    <text x="745" y="244" fill="#2a2724" stroke="none" font-family="Lato, Liberation Sans, sans-serif" font-size="18" font-weight="500" text-anchor="middle">changed postings</text>
+    <text x="480" y="390" fill="#2a2724" stroke="none" font-family="Lato, Liberation Sans, sans-serif" font-size="18" font-weight="500" text-anchor="middle">Scheduled reconciliation, backfill, or a validation run</text>
+  </g>
+</svg>

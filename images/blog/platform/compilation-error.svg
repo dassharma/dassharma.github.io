@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 470" role="img" aria-labelledby="t d">
+  <title id="t">Compilation error</title>
+  <desc id="d">A Standard ABAP class that is not released for cloud fails to compile in ABAP for Cloud Development.</desc>
+  <rect width="960" height="470" rx="18" fill="#f6f1e6"/>
+  <g fill="none" stroke="#2a2724" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M50 70 h360 q16 2 16 16 v218 q-1 16 -16 16 h-360 q-16 -2 -14 -16 v-218 q2 -16 14 -16z" fill="#ffe7b0" stroke="#c4922a" stroke-width="2.4"/>
+    <text x="231" y="112" fill="#2a2724" stroke="none" font-family="Lato, Liberation Sans, sans-serif" font-size="26" font-weight="600" text-anchor="middle">Class</text>
+    <text x="231" y="158" fill="#2a2724" stroke="none" font-family="Lato, Liberation Sans, sans-serif" font-size="16" font-weight="500" text-anchor="middle">Language version</text>
+    <text x="231" y="188" fill="#2a2724" stroke="none" font-family="Lato, Liberation Sans, sans-serif" font-size="22" font-weight="600" text-anchor="middle">Standard ABAP</text>
+    <text x="231" y="236" fill="#a33b32" stroke="none" font-family="Lato, Liberation Sans, sans-serif" font-size="20" font-weight="600" text-anchor="middle">Not released</text>
+    <text x="231" y="264" fill="#a33b32" stroke="none" font-family="Lato, Liberation Sans, sans-serif" font-size="20" font-weight="600" text-anchor="middle">for use in Cloud</text>
+    <path d="M440 190 C485.0 182, 485.0 196, 518 190" stroke="#d07a3a" stroke-width="2.6"/><path d="M514 183 L530 190 L514 197" stroke="#d07a3a" stroke-width="2.6"/>
+    <path d="M554 70 h354 q16 2 16 16 v218 q-1 16 -16 16 h-354 q-16 -2 -14 -16 v-218 q2 -16 14 -16z" fill="#d7e7fb" stroke="#3d6fbe" stroke-width="2.4"/>
+    <text x="732" y="130" fill="#2a2724" stroke="none" font-family="Lato, Liberation Sans, sans-serif" font-size="18" font-weight="500" text-anchor="middle">Used from an object</text>
+    <text x="732" y="178" fill="#2a2724" stroke="none" font-family="Lato, Liberation Sans, sans-serif" font-size="28" font-weight="600" text-anchor="middle">ABAP for</text>
+    <text x="732" y="214" fill="#2a2724" stroke="none" font-family="Lato, Liberation Sans, sans-serif" font-size="26" font-weight="600" text-anchor="middle">Cloud Development</text>
+    <path d="M134 350 h690 q16 2 16 16 v54 q-1 16 -16 16 h-690 q-16 -2 -14 -16 v-54 q2 -16 14 -16z" fill="#f8d0c8" stroke="#c45a4a" stroke-width="2.4"/>
+    <text x="480" y="388" fill="#8d2e28" stroke="none" font-family="Lato, Liberation Sans, sans-serif" font-size="24" font-weight="600" text-anchor="middle">Compilation error</text>
+    <text x="480" y="416" fill="#8d2e28" stroke="none" font-family="Lato, Liberation Sans, sans-serif" font-size="16" font-weight="500" text-anchor="middle">The standard object is not allowed in cloud development</text>
+  </g>
+</svg>

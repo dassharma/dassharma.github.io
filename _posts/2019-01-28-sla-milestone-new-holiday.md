@@ -15,8 +15,8 @@ tags:
   - "Technical Articles"
 excerpt: "Why a newly added holiday can be ignored by SLA milestone calculation, and how to refresh the working calendar so the new day is respected."
 description: "Why a newly added holiday can be ignored by SLA milestone calculation, and how to refresh the working calendar so the new day is respected."
-image: /images/blog/covers/holiday-sla.svg
-image_alt: "Hand-drawn cover of a calendar gaining a holiday sun while an SLA clock is nudged forward"
+image: /images/blog/covers/holiday-sla.jpg
+image_alt: "Caricature of Tamit beside a circled holiday calendar, pointing at a clock"
 original_url: https://community.sap.com/t5/crm-and-cx-blog-posts-by-sap/sla-milestone-calculation-affected-due-to-new-holiday-introduced/ba-p/13405002
 ---
 

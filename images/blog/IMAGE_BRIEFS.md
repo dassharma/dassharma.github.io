@@ -1,13 +1,13 @@
 # Cover image briefs
 
-These are the hero images used on the blog index and at the top of each post. Each file is a hand-drawn SVG placeholder. A later raster caricature can replace the file if it keeps the same path (or the post's `image` front matter is updated).
+Each post hero is a caricature of Tamit Kumar Das Sharma, saved as a JPEG at 1280×720 under `images/blog/covers/`.
 
-- `images/blog/covers/hybrid-events.svg`: A caricature of an SAP architect with a pencil, plugging lightning-bolt events and little API cables between a smiling S/4HANA Cloud box and a fluffy BTP cloud.
-- `images/blog/covers/xco-libraries.svg`: A cartoon developer popping open a toolbox labeled XCO while sketchy ABAP brackets and library books tumble out.
-- `images/blog/covers/platform-agnostic-abap.svg`: One slightly crooked ABAP sheet balanced like a bridge between a chunky on-premise server and a hand-drawn cloud, with a cheerful developer steadying it.
-- `images/blog/covers/custom-sla.svg`: A service technician planting orange milestone flags along a winding path, with a doodled refrigerator waiting at the end for installation.
-- `images/blog/covers/clean-abap.svg`: A messy scribble of a static class on the left being arrowed into a tidy class card stamped "ok" by a tiny factory.
-- `images/blog/covers/email-signatures.svg`: An agent with a pen dropping a big loopy signature onto an otherwise plain outgoing letter.
-- `images/blog/covers/multichannel-email.svg`: One customer envelope splitting into two doodled mailboxes labeled help@ and support@.
-- `images/blog/covers/holiday-sla.svg`: A wall calendar with a sunny holiday circled, beside a clock whose minute hand has just been nudged forward.
-- `images/blog/covers/code-list.svg`: An administrator pointing at a hand-drawn role-code dropdown, with two of the rows crossed out in red pencil.
+- `images/blog/covers/hybrid-events.jpg`: Tamit, pencil in hand, splicing blue event cables from an S/4HANA Cloud box into yellow leads that plug into a BTP cloud.
+- `images/blog/covers/xco-libraries.jpg`: Tamit in a yellow shirt, delighted, holding open a red toolbox labeled XCO as books, gears, and curly braces spill out.
+- `images/blog/covers/platform-agnostic-abap.jpg`: Tamit balancing a plank overhead, an on-premise server on one end, a cloud on the other, and an ABAP card in the middle.
+- `images/blog/covers/custom-sla.jpg`: Tamit kneeling to plant orange flags along a winding path that leads to a refrigerator, stopwatch hanging above the trail.
+- `images/blog/covers/clean-abap.jpg`: Tamit sweeping a scribble of tangled code aside, toward a card with a green check.
+- `images/blog/covers/email-signatures.jpg`: Tamit signing the bottom of a large letter, envelope sketched at the top, with an oversized fountain pen.
+- `images/blog/covers/multichannel-email.jpg`: Tamit juggling sealed letters between a blue mailbox labeled help@ and a yellow mailbox labeled support@.
+- `images/blog/covers/holiday-sla.jpg`: Tamit in a striped shirt, one hand on his chin, pointing at a clock beside a calendar with a holiday circled in red.
+- `images/blog/covers/code-list.jpg`: Tamit in a yellow shirt, pencil out, crossing two rows off a checklist while the others stay ticked.

@@ -16,8 +16,8 @@ tags:
   - "Technical Articles"
 excerpt: "How to restrict a party role code on a registered product with an adapt-mode validation when SAP does not ship a code list restriction for that field."
 description: "How to restrict a party role code on a registered product with an adapt-mode validation when SAP does not ship a code list restriction for that field."
-image: /images/blog/covers/code-list.svg
-image_alt: "Hand-drawn cover of an administrator crossing party roles off a dropdown code list"
+image: /images/blog/covers/code-list.jpg
+image_alt: "Caricature of Tamit crossing rows off a code list with a pencil"
 original_url: https://community.sap.com/t5/crm-and-cx-blog-posts-by-sap/create-custom-code-list-restriction/ba-p/13388223
 ---
 

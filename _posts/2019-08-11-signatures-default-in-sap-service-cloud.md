@@ -13,8 +13,8 @@ tags:
   - "Product Information"
 excerpt: "How an administrator defines corporate signatures in SAP Service Cloud and how an agent defaults one for replies and forwards."
 description: "How an administrator defines corporate signatures in SAP Service Cloud and how an agent defaults one for replies and forwards."
-image: /images/blog/covers/email-signatures.svg
-image_alt: "Hand-drawn cover of an agent choosing a default handwritten signature for an outgoing service email"
+image: /images/blog/covers/email-signatures.jpg
+image_alt: "Caricature of Tamit signing an email letter with an oversized fountain pen"
 original_url: https://community.sap.com/t5/crm-and-cx-blog-posts-by-sap/signatures-default-it-in-sap-service-cloud/ba-p/13398364
 ---
 

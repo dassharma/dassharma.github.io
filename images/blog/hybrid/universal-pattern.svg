@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 470" role="img" aria-labelledby="t d">
+  <title id="t">Universal pattern</title>
+  <desc id="d">The same events-and-APIs path serves reconciliation, revenue, compliance, analytics, and other standard objects.</desc>
+  <rect width="960" height="470" rx="18" fill="#f6f1e6"/>
+  <g fill="none" stroke="#2a2724" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M44 150 h200 q16 2 16 16 v108 q-1 16 -16 16 h-200 q-16 -2 -14 -16 v-108 q2 -16 14 -16z" fill="#d7e7fb" stroke="#3d6fbe" stroke-width="2.4"/>
+    <text x="145" y="206" fill="#2a2724" stroke="none" font-family="Lato, Liberation Sans, sans-serif" font-size="22" font-weight="600" text-anchor="middle">S/4HANA</text>
+    <text x="145" y="236" fill="#2a2724" stroke="none" font-family="Lato, Liberation Sans, sans-serif" font-size="22" font-weight="600" text-anchor="middle">Cloud</text>
+    <path d="M270 220 C315.0 212, 315.0 226, 348 220" stroke="#d07a3a" stroke-width="2.6"/><path d="M344 213 L360 220 L344 227" stroke="#d07a3a" stroke-width="2.6"/>
+    <path d="M384 130 h170 q16 2 16 16 v148 q-1 16 -16 16 h-170 q-16 -2 -14 -16 v-148 q2 -16 14 -16z" fill="#ffe7b0" stroke="#c4922a" stroke-width="2.4"/>
+    <text x="470" y="196" fill="#2a2724" stroke="none" font-family="Lato, Liberation Sans, sans-serif" font-size="20" font-weight="600" text-anchor="middle">Events</text>
+    <text x="470" y="226" fill="#2a2724" stroke="none" font-family="Lato, Liberation Sans, sans-serif" font-size="20" font-weight="600" text-anchor="middle">+ APIs</text>
+    <path d="M580 220 C615.0 212, 615.0 146, 638 140" stroke="#d07a3a" stroke-width="2.6"/><path d="M634 133 L650 140 L634 147" stroke="#d07a3a" stroke-width="2.6"/>
+    <path d="M580 220 C615.0 212, 615.0 226, 638 220" stroke="#d07a3a" stroke-width="2.6"/><path d="M634 213 L650 220 L634 227" stroke="#d07a3a" stroke-width="2.6"/>
+    <path d="M580 220 C615.0 212, 615.0 306, 638 300" stroke="#d07a3a" stroke-width="2.6"/><path d="M634 293 L650 300 L634 307" stroke="#d07a3a" stroke-width="2.6"/>
+    <path d="M674 70 h240 q16 2 16 16 v32 q-1 16 -16 16 h-240 q-16 -2 -14 -16 v-32 q2 -16 14 -16z" fill="#fffdf8" stroke="#2a2724" stroke-width="2.4"/>
+    <text x="795" y="110" fill="#2a2724" stroke="none" font-family="Lato, Liberation Sans, sans-serif" font-size="15" font-weight="500" text-anchor="middle">Inter-company reconciliation</text>
+    <path d="M674 148 h240 q16 2 16 16 v32 q-1 16 -16 16 h-240 q-16 -2 -14 -16 v-32 q2 -16 14 -16z" fill="#fffdf8" stroke="#2a2724" stroke-width="2.4"/>
+    <text x="795" y="188" fill="#2a2724" stroke="none" font-family="Lato, Liberation Sans, sans-serif" font-size="15" font-weight="500" text-anchor="middle">Revenue recognition</text>
+    <path d="M674 226 h240 q16 2 16 16 v32 q-1 16 -16 16 h-240 q-16 -2 -14 -16 v-32 q2 -16 14 -16z" fill="#fffdf8" stroke="#2a2724" stroke-width="2.4"/>
+    <text x="795" y="266" fill="#2a2724" stroke="none" font-family="Lato, Liberation Sans, sans-serif" font-size="15" font-weight="500" text-anchor="middle">Compliance reporting</text>
+    <path d="M674 304 h240 q16 2 16 16 v32 q-1 16 -16 16 h-240 q-16 -2 -14 -16 v-32 q2 -16 14 -16z" fill="#fffdf8" stroke="#2a2724" stroke-width="2.4"/>
+    <text x="795" y="344" fill="#2a2724" stroke="none" font-family="Lato, Liberation Sans, sans-serif" font-size="15" font-weight="500" text-anchor="middle">Analytics pipelines</text>
+    <path d="M674 382 h240 q16 2 16 16 v32 q-1 16 -16 16 h-240 q-16 -2 -14 -16 v-32 q2 -16 14 -16z" fill="#fffdf8" stroke="#2a2724" stroke-width="2.4"/>
+    <text x="795" y="422" fill="#2a2724" stroke="none" font-family="Lato, Liberation Sans, sans-serif" font-size="15" font-weight="500" text-anchor="middle">Any standard data object</text>
+  </g>
+</svg>

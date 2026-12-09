@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 500" role="img" aria-labelledby="t d">
+  <title id="t">ABAP Object Search</title>
+  <desc id="d">ADT search by properties keyword to list APIs released for the BTP ABAP environment.</desc>
+  <rect width="960" height="500" rx="18" fill="#f6f1e6"/>
+  <g fill="none" stroke="#2a2724" stroke-linecap="round" stroke-linejoin="round">
+    <text x="480" y="48" fill="#2a2724" stroke="none" font-family="Lato, Liberation Sans, sans-serif" font-size="26" font-weight="600" text-anchor="middle">ABAP Object Search in ADT</text>
+    <path d="M62 72 h220 q16 2 16 16 v22 q-1 16 -16 16 h-220 q-16 -2 -14 -16 v-22 q2 -16 14 -16z" fill="#ffe7b0" stroke="#c4922a" stroke-width="2.4"/>
+    <text x="173" y="106" fill="#2a2724" stroke="none" font-family="Lato, Liberation Sans, sans-serif" font-size="18" font-weight="600" text-anchor="middle">Search menu</text>
+    <path d="M334 72 h220 q16 2 16 16 v22 q-1 16 -16 16 h-220 q-16 -2 -14 -16 v-22 q2 -16 14 -16z" fill="#d7e7fb" stroke="#3d6fbe" stroke-width="2.4"/>
+    <text x="445" y="106" fill="#2a2724" stroke="none" font-family="Lato, Liberation Sans, sans-serif" font-size="18" font-weight="600" text-anchor="middle">Ctrl + H</text>
+    <path d="M606 72 h290 q16 2 16 16 v22 q-1 16 -16 16 h-290 q-16 -2 -14 -16 v-22 q2 -16 14 -16z" fill="#f8d3b0" stroke="#d07a3a" stroke-width="2.4"/>
+    <text x="752" y="98" fill="#2a2724" stroke="none" font-family="Lato, Liberation Sans, sans-serif" font-size="18" font-weight="600" text-anchor="middle">Ctrl + Shift + A</text>
+    <text x="752" y="118" fill="#2a2724" stroke="none" font-family="Lato, Liberation Sans, sans-serif" font-size="12" font-weight="500" text-anchor="middle">Open ABAP Development Object</text>
+    <path d="M62 152 h834 q16 2 16 16 v68 q-1 16 -16 16 h-834 q-16 -2 -14 -16 v-68 q2 -16 14 -16z" fill="#fffdf8" stroke="#2a2724" stroke-width="2.4"/>
+    <text x="80" y="190" fill="#2a2724" stroke="none" font-family="Lato, Liberation Sans, sans-serif" font-size="18" font-weight="500" text-anchor="start">Properties</text>
+    <path d="M244 166 h610 q16 2 16 16 v14 q-1 16 -16 16 h-610 q-16 -2 -14 -16 v-14 q2 -16 14 -16z" fill="#fff" stroke="#3d6fbe" stroke-width="2.4"/>
+    <text x="550" y="196" fill="#2a2724" stroke="none" font-family="Lato, Liberation Sans, sans-serif" font-size="18" font-weight="500" text-anchor="middle">keyword for released API state</text>
+    <text x="80" y="292" fill="#2a2724" stroke="none" font-family="Lato, Liberation Sans, sans-serif" font-size="18" font-weight="600" text-anchor="start">Result list</text>
+    <path d="M62 312 h834 q16 2 16 16 v88 q-1 16 -16 16 h-834 q-16 -2 -14 -16 v-88 q2 -16 14 -16z" fill="#d9f0e4" stroke="#3d8c6e" stroke-width="2.4"/>
+    <text x="480" y="360" fill="#2a2724" stroke="none" font-family="Lato, Liberation Sans, sans-serif" font-size="20" font-weight="600" text-anchor="middle">Released APIs and artefacts</text>
+    <text x="480" y="392" fill="#2a2724" stroke="none" font-family="Lato, Liberation Sans, sans-serif" font-size="16" font-weight="500" text-anchor="middle">Available for the BTP ABAP environment</text>
+  </g>
+</svg>

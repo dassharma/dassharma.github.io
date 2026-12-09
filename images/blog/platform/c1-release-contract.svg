@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 470" role="img" aria-labelledby="t d">
+  <title id="t">C1 release contract</title>
+  <desc id="d">Adding a C1 contract and marking Use in Cloud Development. Not the recommended deployment approach.</desc>
+  <rect width="960" height="470" rx="18" fill="#f6f1e6"/>
+  <g fill="none" stroke="#2a2724" stroke-linecap="round" stroke-linejoin="round">
+    <text x="480" y="54" fill="#2a2724" stroke="none" font-family="Lato, Liberation Sans, sans-serif" font-size="26" font-weight="600" text-anchor="middle">Add a release contract</text>
+    <path d="M164 84 h630 q16 2 16 16 v218 q-1 16 -16 16 h-630 q-16 -2 -14 -16 v-218 q2 -16 14 -16z" fill="#fffdf8" stroke="#2a2724" stroke-width="2.4"/>
+    <text x="200" y="140" fill="#2a2724" stroke="none" font-family="Lato, Liberation Sans, sans-serif" font-size="18" font-weight="500" text-anchor="start">Contract</text>
+    <path d="M444 108 h120 q16 2 16 16 v14 q-1 16 -16 16 h-120 q-16 -2 -14 -16 v-14 q2 -16 14 -16z" fill="#d7e7fb" stroke="#3d6fbe" stroke-width="2.4"/>
+    <text x="505" y="138" fill="#2a2724" stroke="none" font-family="Lato, Liberation Sans, sans-serif" font-size="24" font-weight="600" text-anchor="middle">C1</text>
+    <text x="200" y="214" fill="#2a2724" stroke="none" font-family="Lato, Liberation Sans, sans-serif" font-size="18" font-weight="500" text-anchor="start">Use in Cloud Development</text>
+    <path d="M444 184 h16 q16 2 16 16 v10 q-1 16 -16 16 h-16 q-16 -2 -14 -16 v-10 q2 -16 14 -16z" fill="#d9f0e4" stroke="#3d8c6e" stroke-width="2.4"/>
+    <path d="M440 206 l8 8 16-18" stroke="#2f7a55" stroke-width="3.2"/>
+    <text x="490" y="212" fill="#2a2724" stroke="none" font-family="Lato, Liberation Sans, sans-serif" font-size="18" font-weight="500" text-anchor="start">marked</text>
+    <path d="M124 360 h710 q16 2 16 16 v46 q-1 16 -16 16 h-710 q-16 -2 -14 -16 v-46 q2 -16 14 -16z" fill="#ffe7b0" stroke="#c4922a" stroke-width="2.4"/>
+    <text x="480" y="392" fill="#2a2724" stroke="none" font-family="Lato, Liberation Sans, sans-serif" font-size="20" font-weight="600" text-anchor="middle">Clears the error here</text>
+    <text x="480" y="418" fill="#2a2724" stroke="none" font-family="Lato, Liberation Sans, sans-serif" font-size="16" font-weight="500" text-anchor="middle">Not the recommended route — cloud deployment still has issues</text>
+  </g>
+</svg>

@@ -12,8 +12,8 @@ tags:
   - "Technical Articles"
 excerpt: "A walk from static ABAP classes to interfaces, private creation methods, and a factory, so object-oriented code stays testable and replaceable."
 description: "A walk from static ABAP classes to interfaces, private creation methods, and a factory, so object-oriented code stays testable and replaceable."
-image: /images/blog/covers/clean-abap.svg
-image_alt: "Hand-drawn cover of a cartoon developer turning a tangled class into a tidy factory-built object"
+image: /images/blog/covers/clean-abap.jpg
+image_alt: "Caricature of Tamit sweeping a tangle of code toward a tidy green check"
 original_url: https://community.sap.com/t5/enterprise-resource-planning-blog-posts-by-sap/way-to-achieve-clean-design-in-abap-classes/ba-p/13446249
 ---
 

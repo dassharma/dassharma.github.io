@@ -9,8 +9,8 @@ tags:
   - "GenAI Assisted Content"
 excerpt: "Three patterns for moving financial postings from SAP S/4HANA Cloud Public Edition to SAP BTP: real-time events, scheduled query services, and a hybrid of both, using transfer pricing as the example."
 description: "Three patterns for moving financial postings from SAP S/4HANA Cloud Public Edition to SAP BTP: real-time events, scheduled query services, and a hybrid of both, using transfer pricing as the example."
-image: /images/blog/covers/hybrid-events.svg
-image_alt: "Hand-drawn cover of a cartoon architect connecting a cloud ERP to event lightning and API plugs"
+image: /images/blog/covers/hybrid-events.jpg
+image_alt: "Caricature of Tamit connecting S/4HANA Cloud event cables to a BTP cloud"
 original_url: https://community.sap.com/t5/technology-blog-posts-by-members/unlock-s-4hana-cloud-secrets-hybrid-events-apis-strategy-for-seamless-btp/ba-p/14326758
 ---
 
@@ -30,7 +30,9 @@ How transfer pricing uses it: GL postings trigger automatic business event notif
 
 **Event Notification**
 
-*(The original post includes a diagram of this event-notification flow.)*
+![GL posting raises an event through SAP Event Mesh to a BTP application](/images/blog/hybrid/event-notification.svg)
+
+*A GL posting sends an event notification through SAP Event Mesh. The payload carries company code, local and group ledger amounts, profit centre, and material valuation.*
 
 Generic applicability: Works for any posting-driven process—revenue recognition, inter-company reconciliation, compliance monitoring.
 
@@ -47,7 +49,9 @@ How transfer pricing uses it: BTP service queries S/4HANA nightly for new/change
 
 **Query Service**
 
-*(The original post includes a diagram of the scheduled query service.)*
+![BTP queries S/4HANA nightly for new or changed financial postings](/images/blog/hybrid/query-service.svg)
+
+*On a nightly schedule, a BTP service pulls new or changed postings from the financial line-item, profitability, and material-valuation services.*
 
 Key services (release-dependent availability):
 
@@ -70,7 +74,9 @@ Transfer pricing demands 99.9% coverage. Smart architects layer all three patter
 
 **Three-tier reference flow**
 
-*(The original post includes a diagram of the three-tier reference flow.)*
+![Events, standard APIs, and bulk extraction feeding BTP processing](/images/blog/hybrid/three-tier-flow.svg)
+
+*Real-time events, standard APIs for catch-up, and a day-one bulk extract of ACDOCA all land in BTP, where exception overrides and business rules run.*
 
 #### Hybrid Extraction BTP Implementation Patterns (Transfer Pricing Example)
 
@@ -114,7 +120,9 @@ Transfer pricing proves the strategy works for complex financial scenarios. The 
 
 **Universal Pattern**
 
-*(The original post includes a diagram of this reusable S/4HANA Cloud to BTP pattern.)*
+![The same events-and-APIs path reused beyond transfer pricing](/images/blog/hybrid/universal-pattern.svg)
+
+*The same events-and-APIs path from S/4HANA Cloud to BTP also covers reconciliation, revenue recognition, compliance reporting, analytics, and other standard data objects.*
 
 Key takeaway: This isn’t “just for transfer pricing”—it’s your reusable blueprint for any S/4HANA Cloud → BTP data integration.
 

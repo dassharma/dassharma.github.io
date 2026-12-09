@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 430" role="img" aria-labelledby="t d">
+  <title id="t">Event notification</title>
+  <desc id="d">A GL posting raises an event through SAP Event Mesh to a BTP application.</desc>
+  <rect width="960" height="430" rx="18" fill="#f6f1e6"/>
+  <g fill="none" stroke="#2a2724" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M44 70 h170 q16 2 16 16 v98 q-1 16 -16 16 h-170 q-16 -2 -14 -16 v-98 q2 -16 14 -16z" fill="#d7e7fb" stroke="#3d6fbe" stroke-width="2.4"/>
+    <text x="130" y="122" fill="#2a2724" stroke="none" font-family="Lato, Liberation Sans, sans-serif" font-size="20" font-weight="600" text-anchor="middle">S/4HANA Cloud</text>
+    <text x="130" y="152" fill="#2a2724" stroke="none" font-family="Lato, Liberation Sans, sans-serif" font-size="20" font-weight="600" text-anchor="middle">GL posting</text>
+    <path d="M274 70 h170 q16 2 16 16 v98 q-1 16 -16 16 h-170 q-16 -2 -14 -16 v-98 q2 -16 14 -16z" fill="#ffe7b0" stroke="#c4922a" stroke-width="2.4"/>
+    <text x="360" y="122" fill="#2a2724" stroke="none" font-family="Lato, Liberation Sans, sans-serif" font-size="20" font-weight="600" text-anchor="middle">Event</text>
+    <text x="360" y="152" fill="#2a2724" stroke="none" font-family="Lato, Liberation Sans, sans-serif" font-size="20" font-weight="600" text-anchor="middle">notification</text>
+    <path d="M504 70 h170 q16 2 16 16 v98 q-1 16 -16 16 h-170 q-16 -2 -14 -16 v-98 q2 -16 14 -16z" fill="#f8d3b0" stroke="#d07a3a" stroke-width="2.4"/>
+    <text x="590" y="122" fill="#2a2724" stroke="none" font-family="Lato, Liberation Sans, sans-serif" font-size="20" font-weight="600" text-anchor="middle">SAP</text>
+    <text x="590" y="152" fill="#2a2724" stroke="none" font-family="Lato, Liberation Sans, sans-serif" font-size="20" font-weight="600" text-anchor="middle">Event Mesh</text>
+    <path d="M734 70 h170 q16 2 16 16 v98 q-1 16 -16 16 h-170 q-16 -2 -14 -16 v-98 q2 -16 14 -16z" fill="#d9f0e4" stroke="#3d8c6e" stroke-width="2.4"/>
+    <text x="820" y="122" fill="#2a2724" stroke="none" font-family="Lato, Liberation Sans, sans-serif" font-size="20" font-weight="600" text-anchor="middle">BTP</text>
+    <text x="820" y="152" fill="#2a2724" stroke="none" font-family="Lato, Liberation Sans, sans-serif" font-size="20" font-weight="600" text-anchor="middle">application</text>
+    <path d="M236 135 C245.0 127, 245.0 141, 242 135" stroke="#d07a3a" stroke-width="2.6"/><path d="M238 128 L254 135 L238 142" stroke="#d07a3a" stroke-width="2.6"/>
+    <path d="M466 135 C475.0 127, 475.0 141, 472 135" stroke="#d07a3a" stroke-width="2.6"/><path d="M468 128 L484 135 L468 142" stroke="#d07a3a" stroke-width="2.6"/>
+    <path d="M696 135 C705.0 127, 705.0 141, 702 135" stroke="#d07a3a" stroke-width="2.6"/><path d="M698 128 L714 135 L698 142" stroke="#d07a3a" stroke-width="2.6"/>
+    <path d="M94 240 h770 q16 2 16 16 v118 q-1 16 -16 16 h-770 q-16 -2 -14 -16 v-118 q2 -16 14 -16z" fill="#fffdf8" stroke="#2a2724" stroke-width="2.4"/>
+    <text x="480" y="278" fill="#2a2724" stroke="none" font-family="Lato, Liberation Sans, sans-serif" font-size="20" font-weight="600" text-anchor="middle">Payload</text>
+    <text x="480" y="314" fill="#2a2724" stroke="none" font-family="Lato, Liberation Sans, sans-serif" font-size="17" font-weight="500" text-anchor="middle">Company code  ·  ledger amounts (local / group)</text>
+    <text x="480" y="344" fill="#2a2724" stroke="none" font-family="Lato, Liberation Sans, sans-serif" font-size="17" font-weight="500" text-anchor="middle">Profit centre  ·  material valuation</text>
+    <text x="480" y="374" fill="#2a2724" stroke="none" font-family="Lato, Liberation Sans, sans-serif" font-size="16" font-weight="500" text-anchor="middle">Accounting event, activated and routed outbound</text>
+  </g>
+</svg>

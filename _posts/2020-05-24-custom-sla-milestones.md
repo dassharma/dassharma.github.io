@@ -12,8 +12,8 @@ tags:
   - "Technical Articles"
 excerpt: "Why SAP Service Cloud's standard SLA time points are not always enough, and how to scope, define, and use custom milestones."
 description: "Why SAP Service Cloud's standard SLA time points are not always enough, and how to scope, define, and use custom milestones."
-image: /images/blog/covers/custom-sla.svg
-image_alt: "Hand-drawn cover of a service technician planting milestone flags along a service-level timeline"
+image: /images/blog/covers/custom-sla.jpg
+image_alt: "Caricature of Tamit planting orange milestone flags on a path toward a refrigerator"
 original_url: https://community.sap.com/t5/crm-and-cx-blog-posts-by-sap/custom-sla-milestones/ba-p/13430875
 ---
 

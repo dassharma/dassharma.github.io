@@ -10,8 +10,8 @@ tags:
   - "Technology Updates"
 excerpt: "What ABAP Extension Libraries (XCO) are, why they help on-premise and BTP code stay consistent, and a small logging example."
 description: "What ABAP Extension Libraries (XCO) are, why they help on-premise and BTP code stay consistent, and a small logging example."
-image: /images/blog/covers/xco-libraries.svg
-image_alt: "Hand-drawn cover of a cartoon developer opening a toolbox of ABAP extension libraries"
+image: /images/blog/covers/xco-libraries.jpg
+image_alt: "Caricature of Tamit opening a red toolbox labeled XCO, full of books and gears"
 original_url: https://community.sap.com/t5/technology-blog-posts-by-sap/unleashing-abap-potential-an-introduction-to-extension-libraries-xco/ba-p/13949814
 ---
 

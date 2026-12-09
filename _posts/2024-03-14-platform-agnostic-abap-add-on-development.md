@@ -11,8 +11,8 @@ tags:
   - "SAP Business Technology Platform"
 excerpt: "How to build ABAP add-ons that run on SAP S/4HANA and on the ABAP environment in SAP BTP, and how released C1 APIs fit into that design."
 description: "How to build ABAP add-ons that run on SAP S/4HANA and on the ABAP environment in SAP BTP, and how released C1 APIs fit into that design."
-image: /images/blog/covers/platform-agnostic-abap.svg
-image_alt: "Hand-drawn cover of one ABAP document standing on both an on-premise server and a cloud"
+image: /images/blog/covers/platform-agnostic-abap.jpg
+image_alt: "Caricature of Tamit balancing an on-premise server and a cloud on an ABAP plank"
 original_url: https://community.sap.com/t5/technology-blog-posts-by-members/platform-agnostic-abap-add-on-development-and-use-of-standard-objects-in/ba-p/13637199
 ---
 
@@ -26,17 +26,23 @@ As mentioned before, SAP's partner eco-system has to always go hand in hand with
 
 To be able to build solutions which are platform agnostic, i.e., would run independently on SAP S/4HANA as well as SAP Business AI Platform, ABAP environment the minimum on-premise version that can be used is the SAP S/4 HANA 1909 version. However, for objects to be deployed to SAP Business AI Platform, ABAP environment it is mandatory that the objects have the ABAP Language Version is set to ABAP for Cloud Development. But then if one tries to make use of any objects from the Standard ABAP, i.e., ABAP Language Version set to as Standard ABAP the following compilation error occurs.
 
-*(The original post shows a screenshot of that compilation error.)*
+![Compilation error when a Standard ABAP class is used from ABAP for Cloud Development](/images/blog/platform/compilation-error.svg)
+
+*A class whose language version is Standard ABAP, and which is not released for cloud, fails to compile inside an ABAP for Cloud Development object.*
 
 Now since this class belongs to the Standard ABAP Language Version and is not released for use in Cloud the compilation error is displayed. This can be resolved by Adding a Release Contract, i.e., C1 contract in this scenario and marking the object for Use in Cloud Development.
 
-*(The original post shows a screenshot of adding the C1 release contract and marking the object for use in cloud development.)*
+![Adding a C1 release contract and marking Use in Cloud Development](/images/blog/platform/c1-release-contract.svg)
+
+*Adding a C1 contract and marking the object for use in cloud development clears that error. The post says this is not the recommended way to deploy to the cloud.*
 
 This way you can make sure that the standard object can be used in cloud environment, but it is not a recommendable approach as there will be issues in deploying to the cloud environment.
 
 Another scenario is where the development fraternity of the partner eco-system tries to reuse objects from standard SAP solution. And to identify objects with a released API state is cumbersome. But with ADT it can be achieved with using keyword in the properties field of the search. The search can be triggered using Search option from the menu bar and selecting ABAP Object Search, or using the keyboard shortcut of Control + H or using the Open ABAP Development Option or the using the keyboard shortcut Control + Shift + A. [Refer the screenshots below]
 
-*(The original post shows screenshots of ABAP Object Search in ADT, filtered to released APIs.)*
+![ABAP Object Search in ADT, filtered by a properties keyword for released APIs](/images/blog/platform/adt-object-search.svg)
+
+*ABAP Object Search (Search menu or Ctrl+H) or Open ABAP Development Object (Ctrl+Shift+A) lists released APIs when a keyword is set in the properties field.*
 
 This way one can list out the released API or artefacts for use in SAP Business AI Platform, ABAP environment, i.e., the objects that would always be available for use in SAP Business AI Platform, ABAP environment. [Refer to the blog Searching Development Objects with the ABAP Object Search for better understanding of search options in ADT.]
 

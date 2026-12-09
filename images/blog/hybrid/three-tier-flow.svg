@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 390" role="img" aria-labelledby="t d">
+  <title id="t">Three-tier reference flow</title>
+  <desc id="d">Events, standard APIs, and bulk extraction layered into BTP processing.</desc>
+  <rect width="960" height="390" rx="18" fill="#f6f1e6"/>
+  <g fill="none" stroke="#2a2724" stroke-linecap="round" stroke-linejoin="round">
+    <text x="330" y="46" fill="#2a2724" stroke="none" font-family="Lato, Liberation Sans, sans-serif" font-size="24" font-weight="600" text-anchor="middle">Three patterns, one BTP side</text>
+    <path d="M50 70 h530 q16 2 16 16 v52 q-1 16 -16 16 h-530 q-16 -2 -14 -16 v-52 q2 -16 14 -16z" fill="#ffe7b0" stroke="#c4922a" stroke-width="2.4"/>
+    <text x="70" y="104" fill="#2a2724" stroke="none" font-family="Lato, Liberation Sans, sans-serif" font-size="20" font-weight="600" text-anchor="start">1  Events</text>
+    <text x="70" y="130" fill="#2a2724" stroke="none" font-family="Lato, Liberation Sans, sans-serif" font-size="15" font-weight="500" text-anchor="start">Real-time GL posting  ·  Invoice → immediate markup</text>
+    <path d="M50 168 h530 q16 2 16 16 v52 q-1 16 -16 16 h-530 q-16 -2 -14 -16 v-52 q2 -16 14 -16z" fill="#d7e7fb" stroke="#3d6fbe" stroke-width="2.4"/>
+    <text x="70" y="202" fill="#2a2724" stroke="none" font-family="Lato, Liberation Sans, sans-serif" font-size="20" font-weight="600" text-anchor="start">2  Standard APIs</text>
+    <text x="70" y="228" fill="#2a2724" stroke="none" font-family="Lato, Liberation Sans, sans-serif" font-size="15" font-weight="500" text-anchor="start">Historical catch-up  ·  Month-end reconciliation</text>
+    <path d="M50 266 h530 q16 2 16 16 v52 q-1 16 -16 16 h-530 q-16 -2 -14 -16 v-52 q2 -16 14 -16z" fill="#f8d3b0" stroke="#d07a3a" stroke-width="2.4"/>
+    <text x="70" y="300" fill="#2a2724" stroke="none" font-family="Lato, Liberation Sans, sans-serif" font-size="20" font-weight="600" text-anchor="start">3  Bulk extraction</text>
+    <text x="70" y="326" fill="#2a2724" stroke="none" font-family="Lato, Liberation Sans, sans-serif" font-size="15" font-weight="500" text-anchor="start">Day 1 baseline  ·  Full ACDOCA load</text>
+    <path d="M694 70 h210 q16 2 16 16 v248 q-1 16 -16 16 h-210 q-16 -2 -14 -16 v-248 q2 -16 14 -16z" fill="#d9f0e4" stroke="#3d8c6e" stroke-width="2.4"/>
+    <text x="800" y="160" fill="#2a2724" stroke="none" font-family="Lato, Liberation Sans, sans-serif" font-size="28" font-weight="600" text-anchor="middle">BTP</text>
+    <text x="800" y="198" fill="#2a2724" stroke="none" font-family="Lato, Liberation Sans, sans-serif" font-size="20" font-weight="600" text-anchor="middle">processing</text>
+    <text x="800" y="236" fill="#2a2724" stroke="none" font-family="Lato, Liberation Sans, sans-serif" font-size="16" font-weight="500" text-anchor="middle">Exception</text>
+    <text x="800" y="258" fill="#2a2724" stroke="none" font-family="Lato, Liberation Sans, sans-serif" font-size="16" font-weight="500" text-anchor="middle">overrides</text>
+    <text x="800" y="280" fill="#2a2724" stroke="none" font-family="Lato, Liberation Sans, sans-serif" font-size="16" font-weight="500" text-anchor="middle">and rules</text>
+    <path d="M606 112 C640.0 104, 640.0 156, 662 150" stroke="#d07a3a" stroke-width="2.6"/><path d="M658 143 L674 150 L658 157" stroke="#d07a3a" stroke-width="2.6"/>
+    <path d="M606 210 C640.0 202, 640.0 216, 662 210" stroke="#d07a3a" stroke-width="2.6"/><path d="M658 203 L674 210 L658 217" stroke="#d07a3a" stroke-width="2.6"/>
+    <path d="M606 308 C640.0 300, 640.0 276, 662 270" stroke="#d07a3a" stroke-width="2.6"/><path d="M658 263 L674 270 L658 277" stroke="#d07a3a" stroke-width="2.6"/>
+  </g>
+</svg>
