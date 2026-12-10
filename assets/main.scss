@@ -38,11 +38,8 @@
   margin-bottom: 0.4rem;
 
   a {
-    color: #477dca;
     font-size: 1.6rem;
     font-weight: 500;
-    text-decoration: underline;
-    text-underline-offset: 3px;
   }
 }
 
@@ -115,7 +112,6 @@
     margin: 0 0 0.3rem;
 
     a {
-      color: inherit;
       font-weight: 500;
     }
   }
@@ -263,9 +259,61 @@
   .blog-tag {
     border-color: #666;
   }
+}
 
-  .header-right .blog-nav-link a {
-    color: #9ec1ff;
+// Text links. Icon buttons (social and additional links) keep their own color.
+$link-teal: #0f6e6e;
+$link-teal-hover: #0a5555;
+$link-teal-visited: #155e75;
+$link-mustard: #e0b13a;
+$link-mustard-hover: #f0c85a;
+$link-mustard-visited: #c9962c;
+
+body:not(.dark) a:not(.button) {
+  color: $link-teal;
+  text-decoration: none;
+  text-underline-offset: 3px;
+  transition: color 150ms ease;
+
+  &:visited {
+    color: $link-teal-visited;
+  }
+
+  &:hover,
+  &:active {
+    color: $link-teal-hover;
+    text-decoration: underline;
+  }
+
+  &:focus-visible {
+    color: $link-teal-hover;
+    text-decoration: underline;
+    outline: 2px solid $link-teal;
+    outline-offset: 3px;
+  }
+}
+
+body.dark a:not(.button) {
+  color: $link-mustard;
+  text-decoration: none;
+  text-underline-offset: 3px;
+  transition: color 150ms ease;
+
+  &:visited {
+    color: $link-mustard-visited;
+  }
+
+  &:hover,
+  &:active {
+    color: $link-mustard-hover;
+    text-decoration: underline;
+  }
+
+  &:focus-visible {
+    color: $link-mustard-hover;
+    text-decoration: underline;
+    outline: 2px solid $link-mustard-hover;
+    outline-offset: 3px;
   }
 }
 
