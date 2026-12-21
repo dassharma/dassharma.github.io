@@ -35,18 +35,18 @@ That gap shows up as familiar questions. Was the spec understood before anything
 
 ## The architecture: eight specialists, one staged pipeline
 
-The swarm is a **staged pipeline**, not an open-ended swarm, for determinism, auditability, and bounded cost. The skill \`/swarm-r2b\` is the orchestrator: it sequences the agents, carries artifacts between them, pauses at the gates, and enforces the review loop cap.
+The swarm is a **staged pipeline**, not an open-ended swarm, for determinism, auditability, and bounded cost. The skill `/swarm-r2b` is the orchestrator: it sequences the agents, carries artifacts between them, pauses at the gates, and enforces the review loop cap.
 
 | # | Agent | Responsibility | Main output |
 | --- | --- | --- | --- |
-| 1 | \`swarm-requirement-analyst\` | Splits the FS into atomic requirements with Given/When/Then acceptance criteria, module ownership, and flagged ambiguities | Requirement breakdown for **Gate 1** |
-| 2 | \`swarm-solution-architect\` | Checks feasibility, applies engagement compliance gates, picks the lowest-risk level of the solution hierarchy, assigns a Clean Core tier, plans artifacts | Solution design and artifact plan for **Gate 2** |
-| 3a | \`swarm-dev-cds\` | CDS views, annotations, analytical models | CDS source and a dev note |
-| 3b | \`swarm-dev-rap\` | Behavior definitions, business objects, projections, services | RAP source and a dev note |
-| 3c | \`swarm-dev-abap-oo\` | Classes, interfaces, BAdI and enhancement implementations | ABAP OO source and a dev note |
-| 4 | \`swarm-unit-test-engineer\` | Writes unit tests against the acceptance criteria; runs them when the adapter allows | Test classes and a result summary |
-| 5 | \`swarm-code-reviewer\` | Reviews code and tests against standards and the approved Clean Core tier; classifies findings by severity | Findings and a \`VERDICT\` |
-| 6 | \`swarm-doc-writer\` | Produces the Technical Spec and the Unit Test Document from templates | TS, UT doc, handover summary for **Gate 3** |
+| 1 | `swarm-requirement-analyst` | Splits the FS into atomic requirements with Given/When/Then acceptance criteria, module ownership, and flagged ambiguities | Requirement breakdown for **Gate 1** |
+| 2 | `swarm-solution-architect` | Checks feasibility, applies engagement compliance gates, picks the lowest-risk level of the solution hierarchy, assigns a Clean Core tier, plans artifacts | Solution design and artifact plan for **Gate 2** |
+| 3a | `swarm-dev-cds` | CDS views, annotations, analytical models | CDS source and a dev note |
+| 3b | `swarm-dev-rap` | Behavior definitions, business objects, projections, services | RAP source and a dev note |
+| 3c | `swarm-dev-abap-oo` | Classes, interfaces, BAdI and enhancement implementations | ABAP OO source and a dev note |
+| 4 | `swarm-unit-test-engineer` | Writes unit tests against the acceptance criteria; runs them when the adapter allows | Test classes and a result summary |
+| 5 | `swarm-code-reviewer` | Reviews code and tests against standards and the approved Clean Core tier; classifies findings by severity | Findings and a `VERDICT` |
+| 6 | `swarm-doc-writer` | Produces the Technical Spec and the Unit Test Document from templates | TS, UT doc, handover summary for **Gate 3** |
 
 Design choices worth calling out:
 
@@ -59,10 +59,10 @@ Design choices worth calling out:
 
 *One generalist agent juggling the whole lifecycle versus a relay of specialists, each with a narrow job.*
 
-\`\`\`
+```
 FS → Analyst ─ GATE 1 (human) → Architect ─ GATE 2 (human) → [CDS | RAP | ABAP-OO builders, parallel]
    → Unit Test Engineer → Reviewer ⇄ (max 3 cycles) → Doc Writer ─ GATE 3 (human) → READY TO TRANSPORT
-\`\`\`
+```
 
 ## Three human-in-the-loop gates
 
@@ -84,9 +84,9 @@ The **unit test engineer** writes tests from the acceptance criteria agreed at G
 
 The **code reviewer** checks correctness, standards (OOP only, no obsolete constructs, method size and nesting limits, exception classes, authorization checks at entry points), and Clean Core, and flags any silent escalation beyond the tier approved at Gate 2. It has read-only tools: it reviews, it does not edit. Its verdict is one of three:
 
-- \`PASS\`: move on to documentation.
-- \`FAIL (cycle n/3)\`: findings go back to the owning builder, then the tester and reviewer run again.
-- \`ESCALATE\`: after the third failed cycle, stop and hand the case to a human with a summary of why it is not converging.
+- `PASS`: move on to documentation.
+- `FAIL (cycle n/3)`: findings go back to the owning builder, then the tester and reviewer run again.
+- `ESCALATE`: after the third failed cycle, stop and hand the case to a human with a summary of why it is not converging.
 
 The cap prevents open-ended token burn, and non-convergence is itself a signal that the design or the requirement needs a human look.
 
@@ -96,21 +96,21 @@ The cap prevents open-ended token burn, and non-convergence is itself a signal t
 
 ## Built for real consulting landscapes
 
-**\`Project_Profile.md\`: one config layer per engagement.** The profile is resolved once per run and injected into every agent. It holds the engagement, SAP version, active modules, the authoritative naming standard, code standards (baseline guides plus customer overrides, where the override wins), the Clean Core policy (\`strict\` or \`balanced\`), the solution hierarchy, optional compliance gates for sensitive domains, and the ADT adapter mode. New engagement, swap the profile, same agents. Its golden rule: trust the real artifacts over scaffold documentation, and flag discrepancies rather than guess.
+**`Project_Profile.md`: one config layer per engagement.** The profile is resolved once per run and injected into every agent. It holds the engagement, SAP version, active modules, the authoritative naming standard, code standards (baseline guides plus customer overrides, where the override wins), the Clean Core policy (`strict` or `balanced`), the solution hierarchy, optional compliance gates for sensitive domains, and the ADT adapter mode. New engagement, swap the profile, same agents. Its golden rule: trust the real artifacts over scaffold documentation, and flag discrepancies rather than guess.
 
-**\`ADT_Adapter_Contract.md\`: file mode by default, live mode when available.** The swarm never talks to SAP directly; it talks to an adapter with two interchangeable modes.
+**`ADT_Adapter_Contract.md`: file mode by default, live mode when available.** The swarm never talks to SAP directly; it talks to an adapter with two interchangeable modes.
 
 | Logical operation | Live mode | File mode (default) |
 | --- | --- | --- |
-| Look up objects, read source | \`mcp__adt__*\` tools | Read exports and source files in the project folders |
-| Create or modify objects | \`mcp__adt__*\` tools | Write or edit source files under the engineering folder |
-| Activate | \`mcp__adt__activate\` | Marked "requires human activation in ADT" |
-| Run unit tests | \`mcp__adt__run_unit_tests\` | Test class plus an "expected results" note, marked "run pending in ADT" |
-| Transport assembly | \`mcp__adt__transport_*\` | Out of scope; the swarm stops at ready-to-transport |
+| Look up objects, read source | `mcp__adt__*` tools | Read exports and source files in the project folders |
+| Create or modify objects | `mcp__adt__*` tools | Write or edit source files under the engineering folder |
+| Activate | `mcp__adt__activate` | Marked "requires human activation in ADT" |
+| Run unit tests | `mcp__adt__run_unit_tests` | Test class plus an "expected results" note, marked "run pending in ADT" |
+| Transport assembly | `mcp__adt__transport_*` | Out of scope; the swarm stops at ready-to-transport |
 
-Live mode is used only when \`mcp__adt__*\` tools are present **and** the profile says \`live\`; otherwise the agents fall back to file mode. In file mode, every artifact that needs a system action carries an \`ADT ACTION REQUIRED\` banner, and a test is never reported as passed if it could not be run.
+Live mode is used only when `mcp__adt__*` tools are present **and** the profile says `live`; otherwise the agents fall back to file mode. In file mode, every artifact that needs a system action carries an `ADT ACTION REQUIRED` banner, and a test is never reported as passed if it could not be run.
 
-This matters in consulting, where many landscapes do not allow an MCP bridge on day one. File mode keeps the swarm usable as a design, code, test, and documentation engine whose outputs a developer applies and activates in ADT. When a bridge is approved, set the mode to \`live\` and the endpoint, and the agents switch without any other change.
+This matters in consulting, where many landscapes do not allow an MCP bridge on day one. File mode keeps the swarm usable as a design, code, test, and documentation engine whose outputs a developer applies and activates in ADT. When a bridge is approved, set the mode to `live` and the endpoint, and the agents switch without any other change.
 
 I have tested the swarm end to end with live ADT MCP on a sample Functional Spec.
 
@@ -136,17 +136,17 @@ If the same agent writes code and tests from the same understanding, its misread
 
 ![Tamit holding a clipboard beside three quick-start steps and the GitHub repository URL](/images/blog/agentic-sap/06-quickstart-cta.png)
 
-*Clone, configure the Project Profile, run \`/swarm-r2b\`.*
+*Clone, configure the Project Profile, run `/swarm-r2b`.*
 
 1. **Clone the repository:**
-   \`\`\`bash
+   ```bash
    git clone https://github.com/dassharma/agentic-sap.git
-   \`\`\`
-2. **Install and configure.** Copy \`agents/*\` to \`<project-root>/.claude/agents/\` and \`skills/swarm-r2b/\` to \`<project-root>/.claude/skills/swarm-r2b/\`. Copy \`config/*\` and \`templates/*\` to a shared project folder, adjust the paths in \`Project_Profile.md\`, and fill in the profile for your engagement. Reload Claude Code so the agents and the skill are discovered.
+   ```
+2. **Install and configure.** Copy `agents/*` to `<project-root>/.claude/agents/` and `skills/swarm-r2b/` to `<project-root>/.claude/skills/swarm-r2b/`. Copy `config/*` and `templates/*` to a shared project folder, adjust the paths in `Project_Profile.md`, and fill in the profile for your engagement. Reload Claude Code so the agents and the skill are discovered.
 3. **Run it:**
-   \`\`\`
+   ```
    /swarm-r2b <path-to-functional-spec>
-   \`\`\`
+   ```
    Approve or adjust at each of the three gates, then collect the artifacts, the Technical Spec, and the Unit Test Document.
 
 ## Open source: fork it, test it, improve it
@@ -155,6 +155,6 @@ The repository is a template with placeholder identifiers, released so SAP archi
 
 - Try it in **file mode** first on a sample Functional Spec, then in **live mode** if your landscape allows an ADT MCP bridge.
 - Challenge the gates, the Clean Core tiering, and the review criteria, and tell me where the process does not match how your projects run.
-- Contribute. One idea on my list is a \`PreToolUse\` write-guard hook for live mode, so write operations against the system are checked by a hard rule and not only by agent instructions.
+- Contribute. One idea on my list is a `PreToolUse` write-guard hook for live mode, so write operations against the system are checked by a hard rule and not only by agent instructions.
 
 Repository: [github.com/dassharma/agentic-sap](https://github.com/dassharma/agentic-sap)
