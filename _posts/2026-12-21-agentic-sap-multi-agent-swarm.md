@@ -16,8 +16,6 @@ image: /images/blog/agentic-sap/01-hero-agentic-sap.png
 image_alt: "Caricature of Tamit conducting a swarm of specialist agents in front of a whiteboard showing a Functional Spec flowing to Clean Core S/4HANA"
 ---
 
-![Caricature of Tamit conducting a swarm of specialist agents in front of a whiteboard showing a Functional Spec flowing to Clean Core S/4HANA](/images/blog/agentic-sap/01-hero-agentic-sap.png)
-
 *agentic-sap: a governed, multi-agent path from Functional Spec to ready-to-transport in the SAP Activate Realize phase.*
 
 ## The hook: one agent in ADT is solved. Governance is not.
