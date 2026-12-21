@@ -14,6 +14,7 @@ excerpt: "Connecting one AI agent to ADT is solved. agentic-sap is an open, clie
 description: "Connecting one AI agent to ADT is solved. agentic-sap is an open, client-neutral Claude Code swarm that takes a Functional Spec through Clean Core design, specialist CDS/RAP/ABAP OO builds, independent unit tests, a bounded review loop, and documentation, with three human gates and a file-to-live ADT adapter."
 image: /images/blog/agentic-sap/01-hero-agentic-sap.png
 image_alt: "Caricature of Tamit conducting a swarm of specialist agents in front of a whiteboard showing a Functional Spec flowing to Clean Core S/4HANA"
+original_url: https://community.sap.com/t5/technology-blog-posts-by-members/agentic-sap-from-functional-spec-to-ready-to-transport-with-a-governed/ba-p/14545822
 ---
 
 *agentic-sap: a governed, multi-agent path from Functional Spec to ready-to-transport in the SAP Activate Realize phase.*
@@ -156,3 +157,5 @@ The repository is a template with placeholder identifiers, released so SAP archi
 - Contribute. One idea on my list is a `PreToolUse` write-guard hook for live mode, so write operations against the system are checked by a hard rule and not only by agent instructions.
 
 Repository: [github.com/dassharma/agentic-sap](https://github.com/dassharma/agentic-sap)
+
+Also published on [SAP Community](https://community.sap.com/t5/technology-blog-posts-by-members/agentic-sap-from-functional-spec-to-ready-to-transport-with-a-governed/ba-p/14545822).
